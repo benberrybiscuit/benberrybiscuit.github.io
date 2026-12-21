@@ -214,18 +214,12 @@ p {
 }
 
 
-.paragraphCols {
+@media (min-width: 1400px) {
+  .paragraphCols {
   -moz-column-count: 2;
   column-count: 2;
-  -moz-column-gap: 1.5em;
-  column-gap: 1.5em;
-}
-@media (max-width: 1199.98px) {
-.paragraphCols {
-  -moz-column-count: 1;
-  column-count: 1;
-  -moz-column-gap: 1.5em;
-  column-gap: 1.5em;
+  -moz-column-gap: 2em;
+  column-gap: 2em;
 }
 }
 

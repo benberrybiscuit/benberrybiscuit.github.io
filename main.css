@@ -635,6 +635,7 @@ section {
   /* fit image */
 }
 
+/*
 .carousel-item {
   transition: transform 1.2s ease;
 }
@@ -645,6 +646,38 @@ section {
   transform: translateY(-16px);
   transition: all 0.6s ease;
 }
+*/
+
+
+
+
+/* Staggered carousel transitions */
+.staggered-carousel.carousel-fade .carousel-item {
+  transition: opacity 0.6s ease-in-out,
+              transform 0.6s ease-in-out;
+  transform: translateY(16px);
+}
+
+/* Active slide */
+.staggered-carousel.carousel-fade .carousel-item.active {
+  transform: translateY(0);
+}
+
+/* Incoming slide */
+.staggered-carousel.carousel-fade .carousel-item-next.carousel-item-start,
+.staggered-carousel.carousel-fade .carousel-item-prev.carousel-item-end {
+  transform: translateY(0);
+}
+
+/* Outgoing slide */
+.staggered-carousel.carousel-fade .active.carousel-item-start,
+.staggered-carousel.carousel-fade .active.carousel-item-end {
+  transform: translateY(-16px);
+}
+
+
+
+
 
 
 

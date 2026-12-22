@@ -635,22 +635,6 @@ section {
   /* fit image */
 }
 
-/*
-.carousel-item {
-  transition: transform 1.2s ease;
-}
-
-.carousel-fade .active.carousel-item-start,
-.carousel-fade .active.carousel-item-end {
-  top: 0px;
-  transform: translateY(-16px);
-  transition: all 0.6s ease;
-}
-*/
-
-
-
-
 /* Staggered carousel transitions */
 .staggered-carousel.carousel-fade .carousel-item {
   transition: opacity 0.6s ease-in-out,
